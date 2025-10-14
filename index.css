@@ -1,3 +1,39 @@
 .darksalmon {
   color: darksalmon;
 }
+.text-lg {
+  font-size: 50px;
+}
+p {
+  color: rgb(101, 26, 26);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+* {
+  font-size: 12px;
+  background-color: bisque;
+}
+a[href] {
+  color: darkcyan;
+}
+div[name] {
+  color: darkslategrey;
+}
+.parent .child {
+  color: hotpink;
+}
+a:hover {
+  color: firebrick;
+}
+.my-btn {
+  background-color: rgb(18, 235, 235);
+  display: inline-block;
+  border: 3px solid #3f3c3c;
+  padding: 5px 10px;
+  border-radius: 5px;
+  box-shadow: 5px 5px 5px rgba(112, 128, 144, 0.852);
+}
+.my-btn:hover{
+    background-color: darkcyan
+    color:aliceblue;
+    box-shadow:10px 10px 5px #000
+}
