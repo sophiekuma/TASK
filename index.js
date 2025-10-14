@@ -1,4 +1,4 @@
-console.log("hello world")
+console.log("hello world");
 2
 2.2
 true
@@ -36,4 +36,23 @@ console.log(2 / 3) //0.6
 console.log(2 % 3) //2
 console.log(2 ** 3) //8
 
-if(true){}else if(){}else{}
+{let a = 10;console,log(a)}
+if(a > 10){
+    console.log("a大於10")
+}else if(a<10){
+    console.log("a小於10")
+}else{
+    console.log("a不大於10也不小於10")
+}
+//
+let year = 2000
+
+if (year % 400 === 0) {
+  console.log(year + " 是閏年")
+} else if (year % 100 === 0) {
+  console.log(year + " 不是閏年")
+} else if (year % 4 === 0) {
+  console.log(year + " 是閏年")
+} else {
+  console.log(year + " 不是閏年")
+}
