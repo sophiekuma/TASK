@@ -331,17 +331,23 @@ let result2 = students
     return {
       ...item,
       age: new Date().getFullYear() - item.birthday.substring(0, 4),
-      name: item.last_name + item.first_name,
+      fullName: item.last_name + " " + item.first_name,
     };
   })
   .filter(function (item) {
     return item.age <= 26;
   });
 console.log(result2);
+//加總 1~10
+//console.log(
+//  [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].reduce(function (total, item) {
+//    return total + item;
+//  }, 0) // 55
+//);
 
 //reduce計算所有學生的年齡總和
 console.log(
-  [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].reduce(function (total, item) {
-    return total + item;
-  }, 0) // 55
+  result2.reduce(function (res, student) {
+    return res + student.age;
+  }, 0)
 );
