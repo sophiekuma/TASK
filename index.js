@@ -351,3 +351,43 @@ console.log(
     return res + student.age;
   }, 0)
 );
+//timer
+window.onload = function () {
+  const $ball = document.querySelector("#ball");
+
+  document.addEventListener("click", function (e) {
+    const clickX = e.clientX;
+    const clickY = e.clientY;
+
+    const stepX = (clickX - $ball.offsetLeft) / 30;
+    const stepY = (clickY - $ball.offsetTop) / 30;
+
+    const timer = setInterval(function () {
+      $ball.style.left = +$ball.style.left.replace("px", "") + stepX + "px";
+      $ball.style.top = +$ball.style.top.replace("px", "") + stepY + "px";
+      console.log($ball.style.left, $ball.style.top);
+      if (
+        Math.abs($ball.offsetLeft - clickX) < 10 ||
+        Math.abs($ball.offsetTop - clickY) < 10
+      ) {
+        clearInterval(timer);
+      }
+    }, 30);
+  });
+};
+
+setTimeout(function () {
+  console.log("timeout 5秒後執行一次");
+}, 5000);
+
+// Demo fetch to a CORS-friendly API
+fetch(
+  "https://datacenter.taichung.gov.tw/swagger/OpenData/38476e5e-9288-4b83-bb33-384b1b36c570"
+)
+  .then(function (response) {
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    return response.json();
+  })
+  .then(function (data) {
+    console.log("demo data:", data);
+  });
